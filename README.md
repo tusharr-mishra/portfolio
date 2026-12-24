@@ -1,6 +1,6 @@
 <div align="center">
 
-# Tushar Mishra — Portfolio
+# Portfolio - Tushar Mishra 
 
 **Software Developer · AI/ML & Cloud Researcher**
 
@@ -12,12 +12,12 @@
 
 ---
 
-Personal portfolio showcasing my engineering projects, research work, experience, technical skills, and resume — built with an Obsidian & Purple aesthetic and fast static deployment on Vercel.
+Personal portfolio showcasing engineering projects, research work, experience, technical skills and resume built with aesthetic and fast static deployment on Vercel.
 
 ## Highlights
 
-- **Projects & Research** — Interactive case studies with custom system visuals, live links, and repositories.
-- **3D Visuals & Motion** — Ambient particle canvas, rotating 3D focus cube, and tilt-reactive cards.
+- **Projects & Research** — Interactive case studies with custom system visuals, live links and repositories.
+- **3D Visuals & Motion** — Ambient particle canvas, rotating 3D focus cube and tilt-reactive cards.
 - **Live GitHub Feed** — Syncs top public repositories with graceful fallback handling.
 - **Official Resume** — Built-in PDF preview and direct download (`public/resume.pdf`).
 - **Portfolio Assistant** — Quick client-side Q&A grounded in my profile data.
