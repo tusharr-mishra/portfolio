@@ -2,7 +2,7 @@
 
 Personal portfolio showcasing my engineering projects, research work, experience, technical skills, and resume across Software Engineering, AI/ML, and Cloud Security.
 
-**[Explore the Portfolio →](https://YOUR-VERCEL-URL.vercel.app)**
+**[Explore the Portfolio →](https://tusharr-mishra.vercel.app/)**
 
 ## About
 
