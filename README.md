@@ -6,12 +6,12 @@ Personal portfolio showcasing my engineering projects, research work, experience
 
 ## About
 
-I'm **Tushar Mishra**, a Computer Science undergraduate focused on building secure AI systems, applied machine learning pipelines, and reliable full-stack applications.
+I'm **Tushar Mishra**, a Computer Science undergraduate focused on building secure AI systems, applied machine learning pipelines and reliable full-stack applications.
 
-- **Education**: B.Tech in Computer Science & Engineering, Amity University, Noida (2024–2028) · CGPA: 9.6 / 10.0 (Merit Scholarship, 6 consecutive semesters)
-- **Experience**: AI & Full Stack Development Intern, YSS Foundation (Jun 2026 – Jul 2026)
-- **Leadership**: Assistant Vice President, Cloud & Cyber Security Club · Technical Team Lead, Department of Artificial Intelligence
-- **Focus Areas**: LLM Security, Applied Machine Learning, Predictive Maintenance, Concurrency-Safe Full-Stack Systems, and Cloud Engineering
+- **Education**: B.Tech in Computer Science & Engineering, Amity University (2024–2028) · CGPA: 9.6 / 10.0 (Merit Scholarship Awardee)
+- **Experience**: AI & Full Stack Development Intern, YSS Foundation, Noida
+- **Leadership**: Assistant Vice President, Cloud & Cyber Security Club · Technical Team Lead, Department of Artificial Intelligence and an active member of Competitive Programming Club 
+- **Focus Areas**: LLM Security, Applied Machine Learning, Predictive Maintenance, Concurrency-Safe Full-Stack Systems and Cloud Engineering
 
 ## Repository Overview
 
@@ -19,7 +19,7 @@ Built with React and Vite, structured around a single data source (`src/data/`) 
 
 ### Key Features
 - **Responsive Layout**: Adapts cleanly across desktop, tablet, and mobile viewports.
-- **Portfolio Sections**: About, Education, Research & Publications, Projects, Experience, Skills, Leadership & Certifications, GitHub Activity, and Contact.
+- **Portfolio Sections**: About, Education, Research & Publications, Projects, Experience, Skills, Leadership & Certifications, GitHub Activity and Contact.
 - **Interactive Views**: Category-filtered projects, case-study modals with custom architecture visuals, 3D accent components, and a client-side Q&A assistant.
 - **Resume**: Original PDF resume served from `public/resume.pdf` with inline preview and direct download.
 
@@ -81,7 +81,3 @@ npm run build
 ## Deployment
 
 Configured for **Vercel** with framework preset **Vite**, build command `npm run build`, and output directory `dist`. Pushing to `main` triggers automatic redeployment.
-
-## Contact
-
-- **Email**: [tusharmishra0710@gmail.com](mailto:tusharmishra0710@gmail.com)
