@@ -1,29 +1,27 @@
 # Tushar Mishra — Portfolio
 
-Welcome to my personal portfolio website! This site showcases my projects, research work, experience, technical skills, and leadership roles across Software Engineering, AI/ML, and Cloud Security.
+Personal portfolio showcasing my engineering projects, research work, experience, technical skills, and resume across Software Engineering, AI/ML, and Cloud Security.
 
-[🌐 Visit the Live Site](https://YOUR-VERCEL-URL.vercel.app)
+**[Explore the Portfolio →](https://YOUR-VERCEL-URL.vercel.app)**
 
-## 👨‍💻 About Me
+## About
 
 I'm **Tushar Mishra**, a Computer Science undergraduate focused on building secure AI systems, applied machine learning pipelines, and reliable full-stack applications.
 
-- **Education**: B.Tech in Computer Science & Engineering, Amity University, Noida (2024–2028) — CGPA: 9.6 / 10.0 (Merit Scholarship, 6 consecutive semesters).
-- **Experience**: AI & Full Stack Development Intern at YSS Foundation (Jun 2026 – Jul 2026).
-- **Leadership**: Assistant Vice President, Cloud & Cyber Security Club · Technical Team Lead, Department of Artificial Intelligence · Active member, Amity Competitive Programming Club.
-- **Focus Areas**: LLM Security, Applied Machine Learning, Predictive Maintenance, Concurrency-Safe Full-Stack Systems, and Cloud Engineering.
+- **Education**: B.Tech in Computer Science & Engineering, Amity University, Noida (2024–2028) · CGPA: 9.6 / 10.0 (Merit Scholarship, 6 consecutive semesters)
+- **Experience**: AI & Full Stack Development Intern, YSS Foundation (Jun 2026 – Jul 2026)
+- **Leadership**: Assistant Vice President, Cloud & Cyber Security Club · Technical Team Lead, Department of Artificial Intelligence
+- **Focus Areas**: LLM Security, Applied Machine Learning, Predictive Maintenance, Concurrency-Safe Full-Stack Systems, and Cloud Engineering
 
-For more details on my projects, research papers, and certifications, check out the [live site](https://YOUR-VERCEL-URL.vercel.app).
+## Repository Overview
 
-## 📂 Repository Overview
-
-This repository contains the source code for my portfolio built with React and Vite, deployed automatically via Vercel.
+Built with React and Vite, structured around a single data source (`src/data/`) and deployed as a static bundle on Vercel.
 
 ### Key Features
-- **Responsive Design**: Adapts cleanly across desktop, tablet, and mobile screens.
-- **Sections**: About, Education, Research & Publications, Projects, Experience, Skills, Leadership & Certifications, GitHub Activity, and Contact.
-- **Interactive Elements**: Project category filters, case-study modals with custom architecture diagrams, 3D visual accents, and a client-side portfolio assistant.
-- **Assets**: Profile images and downloadable PDF resume served from `public/`.
+- **Responsive Layout**: Adapts cleanly across desktop, tablet, and mobile viewports.
+- **Portfolio Sections**: About, Education, Research & Publications, Projects, Experience, Skills, Leadership & Certifications, GitHub Activity, and Contact.
+- **Interactive Views**: Category-filtered projects, case-study modals with custom architecture visuals, 3D accent components, and a client-side Q&A assistant.
+- **Resume**: Original PDF resume served from `public/resume.pdf` with inline preview and direct download.
 
 ### Tech Stack
 
@@ -33,47 +31,57 @@ This repository contains the source code for my portfolio built with React and V
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-## 🛠️ Setup and Local Development
+## Directory Structure
 
-To run the site locally:
+```text
+portfolio/
+├── public/
+│   ├── images/              # Profile photographs
+│   ├── favicon.svg
+│   └── resume.pdf           # Official downloadable resume
+├── src/
+│   ├── config/              # Site config, nav items, and env validation
+│   ├── data/                # Profile, projects, research, and skills data
+│   ├── services/            # GitHub REST API client
+│   ├── hooks/               # Scroll reveal, scroll spy, GitHub activity
+│   ├── utils/               # Assistant engine and contact validation
+│   ├── components/
+│   │   ├── common/          # Shared UI primitives and TiltCard
+│   │   ├── layout/          # Navbar and Footer
+│   │   ├── sections/        # Page sections
+│   │   ├── visuals/         # Ambient canvas, 3D cube, telemetry & project visuals
+│   │   ├── ArchitectureDiagram.jsx
+│   │   ├── GitHubActivity.jsx
+│   │   ├── PortfolioChatbot.jsx
+│   │   ├── ProjectModal.jsx
+│   │   └── ResumeModal.jsx
+│   ├── styles/index.css
+│   ├── App.jsx
+│   └── main.jsx
+├── index.html
+├── package.json
+└── vite.config.js
+```
 
-1. **Clone the Repository**:
-   ```bash
-   git clone https://github.com/tusharr-mishra/portfolio.git
-   cd portfolio
-   ```
+## Setup and Local Development
 
-2. **Install Dependencies**:
-   ```bash
-   npm install
-   ```
+```bash
+git clone https://github.com/tusharr-mishra/portfolio.git
+cd portfolio
+npm install
+npm run dev
+```
 
-3. **Start the Development Server**:
-   ```bash
-   npm run dev
-   ```
+Build for production:
 
-4. **Build for Production**:
-   ```bash
-   npm run build
-   ```
+```bash
+npm run build
+```
 
-## 🚀 Deployment
+## Deployment
 
-This site is configured for automatic deployment on **Vercel**:
-- Import this repository into Vercel.
-- Framework preset: **Vite** · Build command: `npm run build` · Output directory: `dist`.
-- Every push to `main` automatically rebuilds and updates the live site.
+Configured for **Vercel** with framework preset **Vite**, build command `npm run build`, and output directory `dist`. Pushing to `main` triggers automatic redeployment.
 
-## 📫 Contact
+## Contact
 
 - **Email**: [tusharmishra0710@gmail.com](mailto:tusharmishra0710@gmail.com)
-- **GitHub**: [tusharr-mishra](https://github.com/tusharr-mishra)
-- **LinkedIn**: [tusharr-mishra](https://www.linkedin.com/in/tusharr-mishra/)
-- **LeetCode**: [tusharr_mishra](https://leetcode.com/u/tusharr_mishra/)
-
-Feel free to reach out for collaborations, internships, research discussions, or just to connect!
-
----
-
-Thanks for visiting! ⭐ If you find this useful, feel free to star the repo.
