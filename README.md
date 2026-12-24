@@ -1,26 +1,31 @@
-<div align="center">
+# Tushar Mishra — Portfolio
 
-# Portfolio — Tushar Mishra
+Welcome to my personal portfolio website! This site showcases my projects, research work, experience, technical skills, and leadership roles across Software Engineering, AI/ML, and Cloud Security.
 
-**Software Developer · AI/ML & Cloud Researcher**
+[🌐 Visit the Live Site](https://YOUR-VERCEL-URL.vercel.app)
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Add_Vercel_URL-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://YOUR-VERCEL-URL.vercel.app)
+## 👨‍💻 About Me
 
-</div>
+I'm **Tushar Mishra**, a Computer Science undergraduate focused on building secure AI systems, applied machine learning pipelines, and reliable full-stack applications.
 
----
+- **Education**: B.Tech in Computer Science & Engineering, Amity University, Noida (2024–2028) — CGPA: 9.6 / 10.0 (Merit Scholarship, 6 consecutive semesters).
+- **Experience**: AI & Full Stack Development Intern at YSS Foundation (Jun 2026 – Jul 2026).
+- **Leadership**: Assistant Vice President, Cloud & Cyber Security Club · Technical Team Lead, Department of Artificial Intelligence · Active member, Amity Competitive Programming Club.
+- **Focus Areas**: LLM Security, Applied Machine Learning, Predictive Maintenance, Concurrency-Safe Full-Stack Systems, and Cloud Engineering.
 
-Personal portfolio showcasing engineering projects, research work, experience, technical skills, and resume — built for fast static deployment on Vercel.
+For more details on my projects, research papers, and certifications, check out the [live site](https://YOUR-VERCEL-URL.vercel.app).
 
-## Highlights
+## 📂 Repository Overview
 
-- **Projects & Research** — Interactive case studies with custom system visuals, live links, and repositories.
-- **3D Visuals & Motion** — Ambient particle canvas, rotating 3D focus cube, and tilt-reactive cards.
-- **Live GitHub Feed** — Syncs top public repositories with graceful fallback handling.
-- **Official Resume** — Built-in PDF preview and direct download (`public/resume.pdf`).
-- **Portfolio Assistant** — Quick client-side Q&A grounded in profile data.
+This repository contains the source code for my portfolio built with React and Vite, deployed automatically via Vercel.
 
-## Tech Stack
+### Key Features
+- **Responsive Design**: Adapts cleanly across desktop, tablet, and mobile screens.
+- **Sections**: About, Education, Research & Publications, Projects, Experience, Skills, Leadership & Certifications, GitHub Activity, and Contact.
+- **Interactive Elements**: Project category filters, case-study modals with custom architecture diagrams, 3D visual accents, and a client-side portfolio assistant.
+- **Assets**: Profile images and downloadable PDF resume served from `public/`.
+
+### Tech Stack
 
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
@@ -28,21 +33,47 @@ Personal portfolio showcasing engineering projects, research work, experience, t
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-## Local Setup
+## 🛠️ Setup and Local Development
 
-```bash
-git clone https://github.com/tusharr-mishra/portfolio.git
-cd portfolio
-npm install
-npm run dev
-```
+To run the site locally:
 
-To build for production: `npm run build`.
+1. **Clone the Repository**:
+   ```bash
+   git clone https://github.com/tusharr-mishra/portfolio.git
+   cd portfolio
+   ```
+
+2. **Install Dependencies**:
+   ```bash
+   npm install
+   ```
+
+3. **Start the Development Server**:
+   ```bash
+   npm run dev
+   ```
+
+4. **Build for Production**:
+   ```bash
+   npm run build
+   ```
+
+## 🚀 Deployment
+
+This site is configured for automatic deployment on **Vercel**:
+- Import this repository into Vercel.
+- Framework preset: **Vite** · Build command: `npm run build` · Output directory: `dist`.
+- Every push to `main` automatically rebuilds and updates the live site.
+
+## 📫 Contact
+
+- **Email**: [tusharmishra0710@gmail.com](mailto:tusharmishra0710@gmail.com)
+- **GitHub**: [tusharr-mishra](https://github.com/tusharr-mishra)
+- **LinkedIn**: [tusharr-mishra](https://www.linkedin.com/in/tusharr-mishra/)
+- **LeetCode**: [tusharr_mishra](https://leetcode.com/u/tusharr_mishra/)
+
+Feel free to reach out for collaborations, internships, research discussions, or just to connect!
 
 ---
 
-<div align="center">
-
-[Email](mailto:tusharmishra0710@gmail.com) · [LinkedIn](https://www.linkedin.com/in/tusharr-mishra/) · [GitHub](https://github.com/tusharr-mishra) · [LeetCode](https://leetcode.com/u/tusharr_mishra/)
-
-</div>
+Thanks for visiting! ⭐ If you find this useful, feel free to star the repo.
